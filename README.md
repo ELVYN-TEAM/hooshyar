@@ -29,4 +29,4 @@ Get `Hooshyar-v1.8.2.apk` from **[Releases](../../releases)** and install it lik
 
 ---
 
-<p align="center">Made by <b>Arian Pirehadi</b> · ELVYN TEAM</p>
+<p align="center">Made by <b>ELVYN-TEAM</b></p>
